@@ -35,6 +35,6 @@ Este projeto foi desenvolvido como atividade prática para fixação dos conceit
 ## 📁 Estrutura de Arquivos
 
 ```text
-├── index.html                  # Formulário para entrada dos dados das tarefas
+├── rastreadorTarefas.php                  # Formulário para entrada dos dados das tarefas
 ├── rastreadorTarefasAction.php # Processamento das funções, loops e exibição do relatório
 └── README.md                   # Documentação do projeto
